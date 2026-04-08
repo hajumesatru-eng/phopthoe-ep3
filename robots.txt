@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: 
+Sitemap: https://phopthoe-ep3.pages.dev/sitemap.xml
